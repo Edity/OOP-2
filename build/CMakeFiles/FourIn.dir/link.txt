@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/FourIn.dir/link.d CMakeFiles/FourIn.dir/main.cpp.o CMakeFiles/FourIn.dir/src/Four.cpp.o -o FourIn

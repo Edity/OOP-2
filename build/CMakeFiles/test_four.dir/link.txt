@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/test_four.dir/link.d CMakeFiles/test_four.dir/tests/test_four.cpp.o CMakeFiles/test_four.dir/src/Four.cpp.o -o test_four  /usr/lib64/libgtest_main.so.1.15.2 /usr/lib64/libgtest.so.1.15.2

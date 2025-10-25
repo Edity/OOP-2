@@ -1,0 +1,4 @@
+/home/edity/Workspace/Uni/OOP/Lab2/build/CMakeFiles/FourIn.dir
+/home/edity/Workspace/Uni/OOP/Lab2/build/CMakeFiles/test_four.dir
+/home/edity/Workspace/Uni/OOP/Lab2/build/CMakeFiles/edit_cache.dir
+/home/edity/Workspace/Uni/OOP/Lab2/build/CMakeFiles/rebuild_cache.dir
